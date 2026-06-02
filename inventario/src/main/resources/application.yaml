@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: inventario
+
+  datasource:
+    url: jdbc:sqlserver://localhost:54864;databaseName=examen_t1_ArmasKevin;encrypt=true;trustServerCertificate=true
+    username: sa
+    password: sql
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+server:
+  port: 8081
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/

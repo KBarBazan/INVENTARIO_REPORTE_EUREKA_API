@@ -1,0 +1,88 @@
+
+{
+    "producto":"Laptop Lenovo",
+    "categoria":"Tecnologia",
+    "stock":15,
+    "stockMinimo":5,
+    "precio":3500.0,
+    "proveedor":"Lenovo Peru",
+    "ubicacion":"Almacen A"
+}
+
+
+
+{
+    "producto":"Mouse Logitech",
+    "categoria":"Accesorios",
+    "stock":3,
+    "stockMinimo":10,
+    "precio":45.0,
+    "proveedor":"Logitech Peru",
+    "ubicacion":"Almacen B"
+}
+
+
+{
+    "producto":"Teclado Redragon",
+    "categoria":"Accesorios",
+    "stock":8,
+    "stockMinimo":5,
+    "precio":120.0,
+    "proveedor":"Redragon SAC",
+    "ubicacion":"Almacen B"
+}
+
+
+{
+    "producto":"Monitor Samsung 24",
+    "categoria":"Tecnologia",
+    "stock":6,
+    "stockMinimo":4,
+    "precio":750.0,
+    "proveedor":"Samsung Peru",
+    "ubicacion":"Almacen A"
+}
+
+
+{
+    "producto":"Disco SSD Kingston 1TB",
+    "categoria":"Almacenamiento",
+    "stock":2,
+    "stockMinimo":5,
+    "precio":320.0,
+    "proveedor":"Kingston Peru",
+    "ubicacion":"Almacen C"
+}
+
+
+{
+    "producto":"Impresora Epson L3250",
+    "categoria":"Oficina",
+    "stock":12,
+    "stockMinimo":3,
+    "precio":890.0,
+    "proveedor":"Epson Peru",
+    "ubicacion":"Almacen D"
+}
+
+
+{
+    "producto":"Router TP-Link AX1800",
+    "categoria":"Redes",
+    "stock":4,
+    "stockMinimo":8,
+    "precio":280.0,
+    "proveedor":"TP-Link Peru",
+    "ubicacion":"Almacen C"
+}
+
+
+{
+    "producto":"Memoria RAM Kingston 16GB",
+    "categoria":"Componentes",
+    "stock":20,
+    "stockMinimo":5,
+    "precio":210.0,
+    "proveedor":"Kingston Peru",
+    "ubicacion":"Almacen A"
+}
